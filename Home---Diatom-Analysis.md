@@ -1,1 +1,1 @@
-This is Chapter 5 for my PhD Project, which is about Diatom Analysis including MY(MUYEOL) Diatom Data Set and Government Diatom Data SEt.
+This is Chapter 5 for my PhD Project, which is about Diatom Analysis including MY(MUYEOL) Diatom Data Set and Government Diatom Data Set.
