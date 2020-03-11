@@ -1,20 +1,3 @@
----
-title: "Dissimilarity Analysis of First 15 Diatom Samples in Nakdong River, South Korea"
-author: "Muyeol Jung"
-date: "10/03/2020"
-output: github_document
----
-
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
-library(vegan)
-library(tidyverse)
-```
-
-
-
-
-
 # Introduction
 
 Diatoms have been widely used in water qualty assessment because of their traits of sensitivity to changes in environments and ubiquity in water. Kelly and other researchers have adapted diatom to water quality analysis, however, how replicable diatoms are remain unanswered.
