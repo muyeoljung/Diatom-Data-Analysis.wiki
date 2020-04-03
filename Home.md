@@ -1,1 +1,1 @@
-This Wiki page encompasses the results from Diatom Analysis from MY (MUYEOL) Data Set and Government (Gov) Set for Chapter 5 of whole PhD Project.
+This Wiki page encompasses the results of Diatom Analyses from MY (MUYEOL) Data Set and Government (Gov) Set for Chapter 5 of PhD Project.
