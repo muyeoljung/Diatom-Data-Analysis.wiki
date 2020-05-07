@@ -1,1 +1,1 @@
-https://github.com/muyeoljung/Diatom-Data-Analysis/blob/master/plot_zoom.jpg
+![plot_zoom](https://user-images.githubusercontent.com/53538067/81239755-9eaf2e00-8ffd-11ea-8773-7d77b9e9cba0.jpg)
